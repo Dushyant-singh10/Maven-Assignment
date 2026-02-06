@@ -10,9 +10,9 @@ It demonstrates core Maven concepts using both a single-module setup and a multi
 ```
 maven_assignment
 └── multimodule
-    └── multimodule-parent
-        ├── module-a
-        ├── module-b
+    └── ttn.demo
+        ├── demo1
+        ├── demo2
         └── pom.xml
 ```
 
@@ -81,8 +81,8 @@ Different Maven dependency scopes are demonstrated in `pom.xml`:
 
 A multi-module Maven project is created under the `multimodule` directory.
 
-- `multimodule-parent` acts as the parent POM
-- `module-a` and `module-b` are child modules
+- `ttn.demo` acts as the parent POM
+- `demo1` and `demo2` are child modules
 
 To build all modules from the parent directory:
 ```bash
