@@ -9,7 +9,6 @@ It demonstrates core Maven concepts using both a single-module setup and a multi
 
 ```
 maven_assignment
-└── multimodule
     └── ttn.demo
         ├── demo1
         ├── demo2
@@ -79,7 +78,7 @@ Different Maven dependency scopes are demonstrated in `pom.xml`:
 
 ## Question 6: Multi-Module Maven Project
 
-A multi-module Maven project is created under the `multimodule` directory.
+A multi-module Maven project is created under the `ttn.demo directory.
 
 - `ttn.demo` acts as the parent POM
 - `demo1` and `demo2` are child modules
